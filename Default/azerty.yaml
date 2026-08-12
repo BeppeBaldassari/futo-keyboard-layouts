@@ -1,4 +1,6 @@
 name: AZERTY
+layoutSetOverrides:
+  symbols: "azerty_symbols"
 rows:
   - letters:
     - a
